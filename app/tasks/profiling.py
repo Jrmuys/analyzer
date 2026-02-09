@@ -127,7 +127,7 @@ async def _profile_user_async(task_id: str, username: str):
                     subreddit=data.get("subreddit"),
                     created_utc=data.get("created_utc", 0),
                     score=data.get("score", 0),
-                    metadata=data,
+                    metadata_=data,
                     expires_at=expires_at
                 )
                 session.add(content)
